@@ -7,6 +7,7 @@ const NAV_LINKS = [
   { label: 'Skills', href: '#skills' },
   { label: 'Projetos', href: '#projetos' },
   { label: 'Contato', href: '#contato' },
+  { label: 'CV', href: '/cv' },
 ] as const;
 
 export function SiteHeader(): JSX.Element {
@@ -35,7 +36,15 @@ export function SiteHeader(): JSX.Element {
         </nav>
         <div className="flex items-center gap-3">
           <PixelButton
-            href="mailto:contato@leobrizolla.dev"
+            href="/leonardo-brizolla-cv-2025.pdf"
+            size="md"
+            variant="secondary"
+            download="leonardo-brizolla-cv-2025.pdf"
+          >
+            Baixar CV
+          </PixelButton>
+          <PixelButton
+            href="mailto:leobrizolla@proton.me"
             size="md"
             variant="ghost"
           >

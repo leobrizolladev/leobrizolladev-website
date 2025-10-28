@@ -12,27 +12,29 @@ describe('Home Page', () => {
     expect(
       screen.getByRole('heading', {
         level: 1,
-        name: /construo experiências web com cuidado artesanal/i,
+        name: /Desenvolvedor Front-end \(React\/Next\.js\)/i,
       })
     ).toBeInTheDocument();
 
-    expect(
-      screen.getByRole('link', { name: /ver projetos em destaque/i })
-    ).toBeInTheDocument();
+    const downloadLinks = screen.getAllByRole('link', { name: /Baixar CV/i });
+    expect(downloadLinks.length).toBeGreaterThanOrEqual(1);
   });
 
   it('exibe métricas e seções principais', () => {
     render(<Home />);
 
-    expect(screen.getByText(/Anos de código/i)).toBeInTheDocument();
+    expect(screen.getByText(/Experiência front-end/i)).toBeInTheDocument();
     expect(
       screen.getByRole('heading', {
         level: 2,
-        name: /Tecnologia com propósito/i,
+        name: /Tecnologia com propósito e estética/i,
       })
     ).toBeInTheDocument();
     expect(
-      screen.getByRole('heading', { level: 2, name: /Ferramentas que domino/i })
+      screen.getByRole('heading', {
+        level: 2,
+        name: /Ferramentas que domino e exploro/i,
+      })
     ).toBeInTheDocument();
   });
 });

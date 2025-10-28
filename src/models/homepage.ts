@@ -1,15 +1,17 @@
+interface HeroCta {
+  readonly label: string;
+  readonly href: string;
+  readonly download?: string;
+  readonly target?: string;
+  readonly rel?: string;
+}
+
 export interface HeroContent {
   readonly title: string;
   readonly subtitle: string;
   readonly description: string;
-  readonly primaryCta: {
-    readonly label: string;
-    readonly href: string;
-  };
-  readonly secondaryCta: {
-    readonly label: string;
-    readonly href: string;
-  };
+  readonly primaryCta: HeroCta;
+  readonly secondaryCta: HeroCta;
 }
 
 export interface Metric {
@@ -34,13 +36,14 @@ export interface ContactLink {
 }
 
 export const heroContent: HeroContent = {
-  title: 'Construo experiências web com cuidado artesanal',
-  subtitle: 'Leonardo Brizolla · Desenvolvedor full stack',
+  title: 'Desenvolvedor Front-end (React/Next.js)',
+  subtitle: 'Leonardo Brizolla · Front-end Engineer',
   description:
-    'Transformo ideias em produtos digitais performáticos e acessíveis. Apaixonado por DX, arquitetura limpa e interfaces que contam histórias.',
+    'Desenvolvedor front-end com 3+ anos construindo interfaces escaláveis em React/Next.js, unindo performance web, DX e colaboração próxima com Produto e Design.',
   primaryCta: {
-    label: 'Ver projetos em destaque',
-    href: '#projetos',
+    label: 'Baixar CV',
+    href: '/leonardo-brizolla-cv-2025.pdf',
+    download: 'leonardo-brizolla-cv-2025.pdf',
   },
   secondaryCta: {
     label: 'Falar comigo',
@@ -50,8 +53,16 @@ export const heroContent: HeroContent = {
 
 export const heroMetrics: readonly Metric[] = [
   {
-    label: 'Anos de código',
-    value: '+3',
+    label: 'Experiência front-end',
+    value: '+3 anos',
+  },
+  {
+    label: 'Stack principal',
+    value: 'React · Next.js',
+  },
+  {
+    label: 'Qualidade contínua',
+    value: 'TDD · CI/CD',
   },
   // {
   //   label: 'Projetos entregues',
@@ -65,42 +76,86 @@ export const heroMetrics: readonly Metric[] = [
 
 export const aboutItems: readonly AboutItem[] = [
   {
-    title: 'Arquitetura pragmática',
+    title: 'Performance e escalabilidade',
     description:
-      'Busco simplicidade sustentável: design modular, testes sólidos e documentação viva que acelera o onboarding.',
+      'Entrego experiências rápidas com otimizações de carregamento e renderização, garantindo estabilidade mesmo em alto volume.',
   },
   {
-    title: 'Obsessão por DX',
+    title: 'Qualidade orientada a testes',
     description:
-      'Integro toolings que reduzem atrito, automações que evitam retrabalho e padrões que escalam com o time.',
+      'Aplico TDD/BDD, Jest/RTL e pipelines de CI/CD para reduzir regressões e manter cobertura alta em fluxos críticos.',
   },
   {
-    title: 'Interfaces com personalidade',
+    title: 'Colaboração e ownership',
     description:
-      'Gosto de combinar estética retro com acessibilidade moderna — microinterações que dão vida sem pesar na performance.',
+      'Trabalho lado a lado com Produto, Design e Backend, liderando atualizações sem downtime e promovendo documentação viva.',
   },
 ];
 
 export const skillCategories: readonly SkillCategory[] = [
   {
-    name: 'Linguagens',
-    skills: ['TypeScript', 'JavaScript', 'Node.js', 'SQL'],
+    name: 'Linguagens & Frameworks',
+    skills: [
+      'TypeScript',
+      'JavaScript',
+      'React',
+      'Next.js',
+      'Remix (familiar)',
+    ],
   },
   {
     name: 'Frontend',
-    skills: ['React', 'Next.js', 'Tailwind CSS', 'Zustand'],
+    skills: [
+      'Componentização',
+      'Design System',
+      'Acessibilidade',
+      'Styled Components',
+      'CSS Modules',
+      'Code splitting',
+      'Lazy loading',
+    ],
   },
   {
-    name: 'Backend',
-    skills: ['NestJS', 'Prisma', 'PostgreSQL', 'REST', 'GraphQL'],
+    name: 'Qualidade',
+    skills: [
+      'Jest',
+      'React Testing Library',
+      'Cypress',
+      'TDD',
+      'BDD',
+      'Cobertura contínua',
+    ],
   },
   {
-    name: 'DevOps & Cloud',
-    skills: ['Docker', 'AWS', 'Vercel', 'GitHub Actions'],
+    name: 'Arquitetura & Integração',
+    skills: [
+      'Micro Frontends',
+      'Module Federation',
+      'APIs REST',
+      'BFFs',
+      'Documentação técnica',
+    ],
   },
   {
-    name: 'Experimentos',
-    skills: ['Design Systems', 'Storybook'],
+    name: 'DevEx & DevOps',
+    skills: [
+      'CI/CD',
+      'GitHub Actions',
+      'ESLint',
+      'Prettier',
+      'Commitlint',
+      'SonarQube',
+    ],
+  },
+  {
+    name: 'Colaboração',
+    skills: [
+      'Scrum',
+      'Kanban',
+      'Code review',
+      'Trabalho remoto',
+      'Comunicação clara',
+    ],
   },
 ];
 
@@ -112,12 +167,17 @@ export const contactLinks: readonly ContactLink[] = [
   },
   {
     label: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/leobrizolladev/',
+    href: 'https://linkedin.com/in/leobrizolladev',
     description: 'Trajetória profissional e recomendações',
   },
   {
     label: 'E-mail',
     href: 'mailto:leobrizolla@proton.me',
     description: 'Vamos conversar sobre projetos e colaborações',
+  },
+  {
+    label: 'Site',
+    href: 'https://leobrizolladev.com.br',
+    description: 'Portfólio e experimentos recentes',
   },
 ];

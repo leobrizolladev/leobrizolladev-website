@@ -2,6 +2,18 @@
 
 Este arquivo mantém um registro de todas as mudanças relevantes do projeto.
 
+## 2025-10-16
+
+### OTHER: fix(style): projects calculator/todolist
+
+**Commit:** 5dde7ff | **Author:** leobrizolladev
+
+**Arquivos alterados:**
+
+- src/app/globals.css
+
+---
+
 ## 2025-09-30
 
 ### TEST: feat(home): new home 🚀

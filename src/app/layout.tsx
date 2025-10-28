@@ -16,9 +16,9 @@ const cairo = Cairo({
 });
 
 const siteUrl = 'https://leobrizolladev.com.br';
-const siteTitle = 'Leonardo Brizolla — Desenvolvedor Full Stack';
+const siteTitle = 'Leonardo Brizolla — Desenvolvedor Front-end';
 const siteDescription =
-  'Portfólio de Leonardo Brizolla com projetos full stack';
+  'Portfólio e currículo de Leonardo Brizolla, desenvolvedor front-end especializado em React/Next.js e qualidade contínua.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -29,11 +29,12 @@ export const metadata: Metadata = {
   description: siteDescription,
   keywords: [
     'Leonardo Brizolla',
-    'Full Stack',
+    'Front-end',
     'Next.js',
     'React',
-    'Desenvolvedor web',
+    'Desenvolvedor front-end',
     'Portfólio dev',
+    'Currículo React',
   ],
   authors: [{ name: 'Leonardo Brizolla', url: siteUrl }],
   openGraph: {

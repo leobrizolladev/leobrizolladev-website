@@ -1,11 +1,11 @@
 import type { JSX } from 'react';
 import { projects } from '@/models/projects';
 
-const siteUrl = 'https://leobrizolla.dev';
+const siteUrl = 'https://leobrizolladev.com.br';
 const sameAs = [
-  'https://github.com/leobrizolla',
-  'https://www.linkedin.com/in/leobrizolla/',
-  'https://x.com/leobrizolla',
+  'https://github.com/leobrizolladev',
+  'https://linkedin.com/in/leobrizolladev',
+  'https://leobrizolladev.com.br',
 ];
 
 function createSchema() {
@@ -16,10 +16,10 @@ function createSchema() {
         '@type': 'Person',
         '@id': `${siteUrl}#person`,
         name: 'Leonardo Brizolla',
-        jobTitle: 'Desenvolvedor Full Stack',
+        jobTitle: 'Desenvolvedor Front-end (React/Next.js)',
         description:
-          'Desenvolvedor full stack focado em produtos web performáticos, devtools e estética pixel art.',
-        email: 'mailto:contato@leobrizolla.dev',
+          'Desenvolvedor front-end com 3+ anos construindo experiências performáticas em React/Next.js, TDD e cultura de ownership.',
+        email: 'mailto:leobrizolla@proton.me',
         url: siteUrl,
         sameAs,
       },
@@ -27,9 +27,9 @@ function createSchema() {
         '@type': 'WebSite',
         '@id': `${siteUrl}#website`,
         url: siteUrl,
-        name: 'Leonardo Brizolla — Desenvolvedor Full Stack',
+        name: 'Leonardo Brizolla — Desenvolvedor Front-end',
         description:
-          'Portfólio com projetos, experimentos e contato de Leonardo Brizolla.',
+          'Portfólio e currículo de Leonardo Brizolla, desenvolvedor front-end especializado em React/Next.js.',
         publisher: {
           '@id': `${siteUrl}#person`,
         },

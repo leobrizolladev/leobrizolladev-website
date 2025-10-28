@@ -34,7 +34,7 @@ export function ContactSection(): JSX.Element {
               </a>
             ))}
           </div>
-          <PixelButton href="mailto:contato@leobrizolla.dev" size="lg">
+          <PixelButton href="mailto:leobrizolla@proton.me" size="lg">
             Enviar e-mail
           </PixelButton>
         </div>

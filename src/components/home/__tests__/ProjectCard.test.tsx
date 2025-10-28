@@ -21,9 +21,9 @@ describe('ProjectCard', () => {
   });
 
   it('renderiza informações principais do projeto', () => {
-    const project = projects.find((item) => item.id === 'pixel-quest');
+    const project = projects.find((item) => item.id === 'calculator');
     if (!project) {
-      throw new Error('Projeto pixel-quest não encontrado');
+      throw new Error('Projeto calculator não encontrado');
     }
 
     render(<ProjectCard project={project} />);
@@ -31,15 +31,19 @@ describe('ProjectCard', () => {
     expect(
       screen.getByRole('heading', { level: 3, name: project.title })
     ).toBeInTheDocument();
-    expect(screen.getAllByText(/Open source/i)).toHaveLength(2);
-    expect(screen.getByText(/412/)).toBeInTheDocument();
+    expect(screen.getByText(/Em produção/i)).toBeInTheDocument();
+    expect(screen.getByText(/Study/i)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Components - Virtual DOM - JSX/i)
+    ).toBeInTheDocument();
+    expect(screen.getByText(/Tailwind\.css/i)).toBeInTheDocument();
     expect(screen.getByText(project.excerpt)).toBeInTheDocument();
   });
 
   it('dispara evento ao clicar em link do projeto', async () => {
-    const project = projects.find((item) => item.id === 'pixel-quest');
+    const project = projects.find((item) => item.id === 'calculator');
     if (!project) {
-      throw new Error('Projeto pixel-quest não encontrado');
+      throw new Error('Projeto calculator não encontrado');
     }
 
     render(<ProjectCard project={project} />);

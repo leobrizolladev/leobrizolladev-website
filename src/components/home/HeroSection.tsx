@@ -28,6 +28,8 @@ function PixelAvatar(): JSX.Element {
 }
 
 export function HeroSection(): JSX.Element {
+  const { primaryCta, secondaryCta } = heroContent;
+
   return (
     <section
       id="inicio"
@@ -51,15 +53,24 @@ export function HeroSection(): JSX.Element {
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-4">
-            <PixelButton href={heroContent.primaryCta.href} size="lg">
-              {heroContent.primaryCta.label}
+            <PixelButton
+              href={primaryCta.href}
+              size="lg"
+              download={primaryCta.download}
+              target={primaryCta.target}
+              rel={primaryCta.rel}
+            >
+              {primaryCta.label}
             </PixelButton>
             <PixelButton
-              href={heroContent.secondaryCta.href}
+              href={secondaryCta.href}
               size="lg"
               variant="secondary"
+              download={secondaryCta.download}
+              target={secondaryCta.target}
+              rel={secondaryCta.rel}
             >
-              {heroContent.secondaryCta.label}
+              {secondaryCta.label}
             </PixelButton>
           </div>
           <dl className="grid gap-3 sm:grid-cols-3">
